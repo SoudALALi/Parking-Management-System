@@ -1,0 +1,27 @@
+## .NET build artifacts
+bin/
+obj/
+out/
+
+## User-specific / IDE
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+*.swp
+
+## Test results & coverage
+TestResults/
+coverage*.json
+coverage*.xml
+*.trx
+
+## Logs
+Logs/
+logs/
+*.log
+
+## Local secrets
+appsettings.Local.json
+*.pfx
