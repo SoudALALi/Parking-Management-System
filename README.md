@@ -27,15 +27,15 @@ A production-ready **ASP.NET Core 9 Web API** for managing company parking: comp
 ## Solution Structure
 
 ```
-ParkingManagement.sln
+EmployeeCarsAPI.sln
 ├── src/
-│   ├── ParkingManagement.Domain          # Entities, enums, constants (no dependencies)
-│   ├── ParkingManagement.Application     # DTOs, interfaces, services, validators, mapping
-│   ├── ParkingManagement.Persistence     # DbContext, configurations, repositories, migrations, seeding
-│   ├── ParkingManagement.Infrastructure  # JWT tokens, Identity-based auth/user/role services
-│   └── ParkingManagement.API             # Controllers, middleware, Swagger, Serilog, DI wiring
+│   ├── EmployeeCarsAPI.Domain          # Entities, enums, constants (no dependencies)
+│   ├── EmployeeCarsAPI.Application     # DTOs, interfaces, services, validators, mapping
+│   ├── EmployeeCarsAPI.Persistence     # DbContext, configurations, repositories, migrations, seeding
+│   ├── EmployeeCarsAPI.Infrastructure  # JWT tokens, Identity-based auth/user/role services
+│   └── EmployeeCarsAPI.API             # Controllers, middleware, Swagger, Serilog, DI wiring
 └── tests/
-    └── ParkingManagement.Tests           # xUnit tests (services, repositories, validators, controllers)
+    └── EmployeeCarsAPI.Tests           # xUnit tests (services, repositories, validators, controllers)
 ```
 
 Dependency flow: `API → Infrastructure → Persistence → Application → Domain`.
@@ -51,13 +51,13 @@ Dependency flow: `API → Infrastructure → Persistence → Application → Dom
 
 ```bash
 # 1. Restore & build
-dotnet build ParkingManagement.sln
+dotnet build EmployeeCarsAPI.sln
 
 # 2. (Optional) point at your SQL Server — edit
-#    src/ParkingManagement.API/appsettings.json → ConnectionStrings:DefaultConnection
+#    src/EmployeeCarsAPI.API/appsettings.json → ConnectionStrings:DefaultConnection
 
 # 3. Run the API — migrations are applied and sample data is seeded automatically
-dotnet run --project src/ParkingManagement.API
+dotnet run --project src/EmployeeCarsAPI.API
 ```
 
 Open **`/swagger`** for the interactive API documentation.
